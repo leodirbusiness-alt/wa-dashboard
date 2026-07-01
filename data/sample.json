@@ -1,0 +1,138 @@
+{
+  "_meta": {
+    "group_name": "Deutsch B1 Lerngruppe (Sample)",
+    "processed_at": "2026-06-30 12:00:00",
+    "message_count": 284,
+    "model": "openai/gpt-oss-120b:free"
+  },
+  "deadlines": [
+    {
+      "title": "Hausaufgabe: Thema 12 - Relativsätze",
+      "subject": "Deutsch B1 | Grammatik | Hausaufgabe",
+      "due_date": "03.07.2026",
+      "details": "Arbeitsblatt S. 45-47, Aufgaben 1-8. Relativsätze mit Nominativ und Akkusativ üben.",
+      "urgency": "high",
+      "sources": [
+        {"text": "Leute vergesst morgen die Wiederholungs-/Lernstunde um 12 Uhr nicht", "meta": "[29.06 1:40 AM] Lehrerin", "id": "1"},
+        {"text": "Bitte macht die Hausaufgabe bis Freitag", "meta": "[28.06 3:15 PM] Lehrerin", "id": "2"}
+      ]
+    },
+    {
+      "title": "Prüfungsanmeldung B1",
+      "subject": "Deutsch B1 | Prüfung",
+      "due_date": "15.07.2026",
+      "details": "Anmeldefrist für die B1 Prüfung im August. Formular ausfüllen und 180€ bezahlen.",
+      "urgency": "high",
+      "sources": [
+        {"text": "Die Anmeldung für die B1 Prüfung muss bis zum 15. Juli bei mir sein", "meta": "[25.06 10:30 AM] Lehrerin", "id": "47"}
+      ]
+    },
+    {
+      "title": "Vokabeltest: Kapitel 8",
+      "subject": "Deutsch B1 | Wortschatz",
+      "due_date": "01.07.2026",
+      "details": "Alle Vokabeln aus Kapitel 8 (Thema: Gesundheit und Körper). Schriftlicher Test.",
+      "urgency": "medium",
+      "sources": [
+        {"text": "Nächste Woche schreiben wir einen Vokabeltest über Kapitel 8", "meta": "[27.06 7:45 PM] Lehrerin", "id": "82"}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "topic": "Relativsätze mit Nominativ und Akkusativ",
+      "subject": "Deutsch B1 | Grammatik",
+      "date": "29.06.2026",
+      "details": "Wiederholung: Relativpronomen im Nominativ (der/die/das) und Akkusativ (den/die/das). Übungen S. 44-45.",
+      "sources": [
+        {"text": "Heute machen wir Relativsätze - bitte Seite 44 aufmachen", "meta": "[29.06 12:00 PM] Lehrerin", "id": "5"}
+      ]
+    },
+    {
+      "topic": "Sprechen: Über Erfahrungen berichten",
+      "subject": "Deutsch B1 | Sprechen",
+      "date": "28.06.2026",
+      "details": "Partnerarbeit: Berichtet über eure letzte Reise. Benutzt Präsens und Perfekt.",
+      "sources": [
+        {"text": "Sprechübung: Erzählt eurem Partner von einer Reise", "meta": "[28.06 2:30 PM] Lehrerin", "id": "18"}
+      ]
+    },
+    {
+      "topic": "Thema 11: Wohnungssuche",
+      "subject": "Deutsch B1 | Lesen | Wortschatz",
+      "date": "27.06.2026",
+      "details": "Text lesen: \"Eine Wohnung in Berlin suchen\". Neue Vokabeln: die Miete, der Vermieter, der Mietvertrag, die Kaution.",
+      "sources": [
+        {"text": "Lest den Text auf Seite 38 und markiert die neuen Wörter", "meta": "[27.06 6:00 PM] Lehrerin", "id": "35"}
+      ]
+    },
+    {
+      "topic": "Schreiben: Beschwerdebrief",
+      "subject": "Deutsch B1 | Schreiben",
+      "date": "26.06.2026",
+      "details": "Aufbau eines formellen Beschwerdebriefs. Redemittel: 'Ich möchte mich beschweren...', 'Leider muss ich feststellen...'",
+      "sources": [
+        {"text": "Nächste Woche schreiben wir einen Beschwerdebrief", "meta": "[26.06 10:00 AM] Lehrerin", "id": "54"}
+      ]
+    },
+    {
+      "topic": "Hören: Telefonische Auskunft",
+      "subject": "Deutsch B1 | Hören",
+      "date": "25.06.2026",
+      "details": "Hörverstehen: Telefonische Ansagen am Bahnhof verstehen. Aufgabe: Notieren Sie die Abfahrtszeiten und Gleise.",
+      "sources": [
+        {"text": "Hörübung - bitte Kopfhörer bereitlegen", "meta": "[25.06 11:15 AM] Lehrerin", "id": "68"}
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Wiederholungs-/Lernstunde",
+      "subject": "Deutsch B1 | Unterricht",
+      "date": "30.06.2026",
+      "location": "Online (Zoom)",
+      "details": "Zusätzliche Lernstunde zur Prüfungsvorbereitung. Bringt eure Fragen mit!",
+      "sources": [
+        {"text": "Leute vergesst morgen die Wiederholungs-/Lernstunde um 12 Uhr nicht", "meta": "[29.06 1:40 AM] Lehrerin", "id": "1"}
+      ]
+    },
+    {
+      "title": "Prüfungssimulation B1",
+      "subject": "Deutsch B1 | Prüfung",
+      "date": "05.07.2026",
+      "location": "Klassenzimmer 3",
+      "details": "Simulierte B1 Prüfung mit allen 4 Teilen (Lesen, Hören, Schreiben, Sprechen). Dauer: ca. 3 Stunden.",
+      "sources": [
+        {"text": "Am 5. Juli machen wir eine Prüfungssimulation", "meta": "[20.06 8:00 PM] Lehrerin", "id": "112"}
+      ]
+    },
+    {
+      "title": "Kursabschlussfeier",
+      "subject": "Deutsch B1 | Aktivität",
+      "date": "05.08.2026",
+      "location": "Café Central, Hauptstraße 15",
+      "details": "Gemeinsames Essen und Austausch. Jeder bringt etwas mit (Getränke oder Essen).",
+      "sources": [
+        {"text": "Am Ende des Kurses machen wir eine kleine Feier", "meta": "[18.06 9:30 PM] Lehrerin", "id": "156"}
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "message": "Du hast die Hausaufgabe von Thema 11 (Wohnungssuche) noch nicht gemacht",
+      "subject": "Deutsch B1 | Hausaufgabe",
+      "urgency": "medium",
+      "sources": [
+        {"text": "Einige haben die Hausaufgabe von letzter Woche noch nicht geschickt", "meta": "[28.06 5:00 PM] Lehrerin", "id": "42"}
+      ]
+    },
+    {
+      "message": "Wiederholung: Relativpronomen im Dativ und Genitiv fehlen noch",
+      "subject": "Deutsch B1 | Grammatik",
+      "urgency": "low",
+      "sources": [
+        {"text": "Die Relativsätze im Dativ und Genitiv schauen wir uns nächste Woche an", "meta": "[29.06 12:30 PM] Lehrerin", "id": "9"}
+      ]
+    }
+  ]
+}
