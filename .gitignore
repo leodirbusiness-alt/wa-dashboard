@@ -30,6 +30,10 @@ __pycache__/
 .venv/
 venv/
 
+# Internal strategy docs (public repo shouldn't have posting plans)
+REDDIT_POSTS.md
+REDDIT_PLAN.md
+
 # OS
 Thumbs.db
 .DS_Store
